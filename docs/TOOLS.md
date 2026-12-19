@@ -326,3 +326,5 @@ Searchable HTTP header reference with an inspector for pasted header blocks.
 - **Reference**: Filter common request and response headers by name, description or direction, with an explanation and example for each.
 - **Inspect**: Paste raw headers. Request/status lines and HTTP/2 pseudo-headers are ignored, duplicate headers keep their order, folded continuation lines are joined, and invalid lines are reported with line numbers.
 - **Output**: Copy or download the normalized `Name: value` block. Everything runs in the tab.
+
+- **Meta Tag Generator** (/meta-tag-generator): Generate escaped title, description, canonical URL and Open Graph tags. Processing stays in the browser.

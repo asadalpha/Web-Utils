@@ -26,6 +26,10 @@ Web Utils is a collection of small tools for PDFs, images, video, audio, text, c
 
 The full list of tools is in [docs/TOOLS.md](docs/TOOLS.md).
 
+| Tool | Description |
+| :--- | :--- |
+| [Meta Tag Generator](/meta-tag-generator) | Generate escaped title, description, canonical URL and Open Graph tags. |
+
 ## MCP server
 
 AI agents can use the text and data tools through the MCP server at `https://webutils.site/mcp`:
