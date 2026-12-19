@@ -26,6 +26,10 @@ Web Utils is a collection of small tools for PDFs, images, video, audio, text, c
 
 The full list of tools is in [docs/TOOLS.md](docs/TOOLS.md).
 
+| Tool | Description |
+| :--- | :--- |
+| [Fancy to Plain Text](/fancy-to-plain-text) | Normalize compatible styled Unicode text and optionally remove strike or underline overlays. |
+
 ## MCP server
 
 AI agents can use the text and data tools through the MCP server at `https://webutils.site/mcp`:
